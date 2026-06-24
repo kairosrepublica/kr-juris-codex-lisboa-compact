@@ -1,95 +1,91 @@
-# KR_Juris_Codex — The Lisboa Compact
+<div align="center">
 
-<p align="center">
-  <strong>A compact operating philosophy for formal facts, evidence, authority, and execution.</strong><br>
-  <em>Legislated on 24 June 2026 in Lisboa, Portugal.</em>
-</p>
+# KR Juris Codex
 
----
+## The Lisboa Compact
 
-## What this is
+**Facts before fluency. Authority before action. Execution before agreement.**
 
-**KR_Juris_Codex — The Lisboa Compact** is a public-facing marker for a private internal governance system.
+*Legislated on 24 June 2026 in Lisboa, Portugal.*
 
-It is not a legal filing, not legal advice, not a document dump, and not a disclosure of private case files. It is a philosophical and operational declaration: serious formal affairs require controlled facts, evidence discipline, authority verification, minimum disclosure, and clear execution mechanics.
-
-The private source materials remain private. This repository intentionally publishes only a high-level description.
+</div>
 
 ---
 
-## Core idea
+## A compact doctrine for formal life
 
-Modern life forces individuals to interact with banks, lawyers, accountants, notaries, immigration offices, tax authorities, brokers, landlords, tenants, companies, and governments. Most failures in those systems do not come from lack of intelligence. They come from uncontrolled facts, vague authority, oral assumptions, missing evidence, weak follow-up, and bureaucratic drift.
+The Lisboa Compact is a philosophy of action for a world where words, documents, institutions, signatures, deadlines, and evidence decide real outcomes.
 
-The Lisboa Compact is designed against those failures.
+Its central claim is simple: intelligence is not enough. Formal life fails when facts are loose, authority is assumed, evidence is missing, language is decorative, and execution is left vague.
 
-It asks one blunt question before every formal action:
-
-> What must be true, who has authority, what evidence proves it, what is disclosed, and what happens if execution fails?
+The Compact is built to resist that failure.
 
 ---
 
-## Operating principles
+## The governing question
 
-### Controlled facts over memory
+Before any serious formal act, the Compact asks:
 
-Memory is useful, but it is not proof. Formal work must distinguish confirmed facts, owner-stated facts, evidence-backed facts, assumptions, inference, and unresolved gaps.
+> What is true, who can act, what proves it, what must be said, and what happens next?
 
-### Authority before action
-
-A person who talks is not automatically a person who can bind a company, bank, institution, tenant, service provider, or counterparty. Capacity, authority, signing form, scope, and proof must be checked before relying on a formal act.
-
-### Minimum disclosure
-
-Internal understanding should be complete. External disclosure should be minimal. The system should know what matters without exposing what does not need to be exposed.
-
-### Execution before agreement
-
-A polished contract is not enough. A safe agreement must define who does what, by when, how completion is proven, what failure means, and who follows up.
-
-### Evidence before fluency
-
-Elegant language is secondary. Dates, identities, roles, amounts, versions, source documents, and evidence quality matter more than smooth prose.
-
-### Anti-bureaucracy
-
-The purpose is not to create paperwork. The purpose is to reduce risk. The system must stay compact enough to use under pressure and strict enough to prevent expensive mistakes.
-
-### Minimalism without fragility
-
-The governing style is minimalist, concise, and refined. No artificial complexity. No unnecessary entities. No decorative frameworks. But minimalism must not destroy robustness, completeness, risk control, or required function.
+This question is deliberately plain. It cuts through performance, bureaucracy, confidence, and noise.
 
 ---
 
-## The public boundary
+## Five commands
 
-This repository does **not** publish private legal facts, tax identifiers, bank details, personal documents, contracts, case files, signatures, immigration records, or dispute evidence.
-
-Public material may describe the philosophy. Private controlled files remain outside the repository unless expressly approved for publication after separate review.
+| Command | Meaning |
+|---|---|
+| **Control the facts** | Separate proof, memory, inference, assumption, and uncertainty. |
+| **Verify authority** | A speaker is not automatically a signer; a helper is not automatically an agent. |
+| **Preserve evidence** | Oral comfort is weak. Written, dated, source-linked records endure. |
+| **Say only what is necessary** | Precision beats exposure. Silence is sometimes a control. |
+| **Design execution** | An agreement is incomplete until performance, proof, failure, and follow-up are defined. |
 
 ---
 
-## Date and place
+## Operating style
 
-The Lisboa Compact was crystallized and publicly marked on:
+The Lisboa Compact rejects theatrical complexity. It favors systems that are small enough to use under pressure and strict enough to prevent expensive mistakes.
+
+Its style is:
 
 ```text
-24 June 2026
-Lisboa, Portugal
+minimal language
+controlled facts
+clear authority
+written evidence
+bounded disclosure
+executable next steps
 ```
+
+Minimalism here is not fragility. A compact system must still be complete, robust, and risk-aware.
 
 ---
 
-## Status
+## Why Lisboa
 
-```text
-Public status: philosophical description only
-Private status: internal operating law and fact-governance system
-Publication boundary: no private Markdown source files uploaded
-```
+Lisboa is the place where this doctrine was crystallized into a named compact: a rule of clarity for formal affairs, institutional friction, and cross-border life.
+
+The city matters because the discipline matters: when the environment is complex, the method must become sharper.
 
 ---
 
-## Motto
+## Aphorisms
 
-> Fewer words. Better facts. Clearer authority. Safer execution.
+> A fluent sentence is not a verified fact.
+
+> A friendly representative is not always an authorized actor.
+
+> A signed document is not complete if nobody knows how it will be executed.
+
+> Fewer words. Better facts. Safer action.
+
+---
+
+<div align="center">
+
+**KR Juris Codex — The Lisboa Compact**
+*Lisboa, Portugal · 24 June 2026*
+
+</div>
